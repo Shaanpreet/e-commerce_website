@@ -1,0 +1,863 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Sour Gummy", sans-serif;
+  color: #fff;
+}
+
+html,
+body {
+  height: 100%;
+
+  width: 100%;
+  scroll-behavior: smooth;
+}
+*::selection {
+  background-color: #fff;
+  color: #F9B751;
+}
+
+body::-webkit-scrollbar {
+  display: block;
+  width: 8px;
+  background: #cd6804;
+}
+body::-webkit-scrollbar-thumb {
+  background-color: #fff;
+
+  border-radius: 50px;
+}
+body {
+  overflow-x: hidden;
+}
+
+/*Effect of light near logo to make it look smooth*/ 
+#cursor-blur {
+  height: 500px;
+  width: 500px;
+  background-color: rgba(218, 136, 34, 0.3);
+  border-radius: 50%;
+  position: fixed;
+  filter: blur(80px);
+  z-index: 9;
+  transition: all linear 0.4s;
+}
+
+
+.menu-toggle{
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+#nav {
+color: #000;
+  height: 130px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 120px;
+  gap: 50px;
+  position: fixed;
+  justify-content: space-between;
+  z-index: 999;
+  background-color: rgba(206, 130, 44, 0.507);
+}
+#nav a {
+  text-decoration: none; 
+  color: inherit; 
+}
+
+
+#nav .logo {
+  height: 4.5vw;
+}
+
+ .nav-links{
+  display: flex;
+  gap: 20px;
+}
+
+
+#nav a h4 {
+  text-transform: uppercase;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 1.15vw;
+  transition: color 0.3s ease;
+}
+
+
+#nav a.h4:hover {
+  color: #de981f;
+}
+
+
+
+video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  z-index: -1;
+  position: fixed;
+}
+
+#main {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.39);
+}
+
+#page1 {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  z-index: 10;
+}
+#page1 h1 {
+  font-size: 7.5vw;
+  font-weight: 900;
+  position: relative;
+}
+#page1 h1::before {
+  content: "EAT. BAKE. ENJOY.";
+  position: absolute;
+  color: #000;
+  top: -6px;
+  left: -6px;
+  -webkit-text-stroke: 1.5px #633c01;
+  z-index: -1;
+}
+#page1 h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+#page1 p {
+  font-size: 1.2vw;
+  font-weight: 500;
+  width: 80%;
+}
+#page1 #arrow {
+  height: 130px;
+  width: 130px;
+   font-size: 20px;
+  background-color: transparent;
+  border: 2px solid #E2611C;
+  position: absolute;
+  display: flex;
+  left: -2%;
+  bottom: 0%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all ease 0.5s;
+}
+
+#page1 #arrow:hover {
+  scale: 0.4;
+  background-color: #fdd700;
+
+}
+
+#arrow{
+  height: 100%;
+  width: 100%;
+  font-size: 20px;
+}
+#page2 {
+  min-height: 100vh;
+  width: 100%;
+  z-index: 10;
+}
+
+#scroller {
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  z-index: 10;
+}
+#scroller::-webkit-scrollbar {
+  display: none;
+}
+#scroller-in {
+  display: inline-block;
+  white-space: nowrap;
+  animation-name: scroll;
+  animation-duration: 40s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+#scroller h4 {
+  display: inline-block;
+  font-size: 120px;
+  font-weight: 900;
+  font-family: "Sour Gummy", sans-serif;
+  margin-right: 20px;
+  transition: all linear 0.3s;
+  color: #f0b01b;
+  -webkit-text-stroke: #ffffff;
+}
+#scroller h4:hover {
+  color: #86370C;
+  -webkit-text-stroke:  #86370C;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+#about-us {
+  height: 40vh;
+  width: 100%;
+
+  display: flex;
+  padding: 0 50px;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+  justify-content: space-around;
+}
+#about-us img {
+  height: 220px;
+  width: 220px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+#about-us-in {
+  width: 50%;
+  text-align: center;
+}
+#about-us-in h3 {
+  font-size: 54px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+#about-us-in p {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#cards-container {
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  position: relative;
+  z-index: 10;
+}
+.card {
+  height: 80%;
+  width: 24%;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  transition: all ease 0.6s;
+}
+#card1 {
+  background-image: url(alex-lvrs-On2VseHUDXw-unsplash.jpg);
+}
+#card2 {
+  background-image: url(deva-williamson-S2jw81lfrG0-unsplash.jpg);
+}
+#card3 {
+  background-image: url(aneta-voborilova-c8ovzYe3z0s-unsplash.jpg);
+}
+.overlay {
+  height: 100%;
+  width: 100%;
+  background-color: #a22307db;
+  padding-top: 50px;
+  opacity: 0;
+  transition: all ease 0.6s;
+}
+.overlay h4 {
+  color: #000;
+  font-size: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+.overlay p {
+  color: #000;
+  font-size: 18px;
+
+}
+.card:hover .overlay {
+  opacity: 1;
+}
+.card:hover {
+  transform: rotate3d(-1, 1, 0, 20deg);
+}
+
+#green-div {
+  height: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to left bottom, #c46b2f, #bb4e0b);
+}
+#green-div h4 {
+  width: 100%;
+  line-height: 50px;
+  color: #000;
+  text-align: center;
+  font-weight: 800;
+  font-size: 27px;
+  text-transform: uppercase;
+}
+
+#CTA{
+
+  margin: 100px 100px;
+  padding: 10px 5px;
+  background: linear-gradient(to left bottom, #cb5506, #e8ce07);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+
+  width: 20%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px ;
+}
+#CTA:hover{
+color: #633c01;
+}
+
+#page3 {
+  height: 120vh;
+  width: 100%;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+}
+#page3 h1{
+   display: flex;
+  flex-direction: column; 
+  align-items: center;   
+  text-align: center; 
+}
+#page3 > p {
+  font-size: 35px;
+  font-weight: 700;
+  width: 60%;
+  line-height: 45px;
+  text-align: center;
+}
+
+#page3 img {
+  position: absolute;
+  height: 60px;
+}
+#page3 #colon1 {
+  left: 15%;
+  top: 25%;
+}
+#page3 #colon2 {
+  bottom: 30%;
+  right: 15%;
+  
+}
+#page4 {
+
+  display: flex;
+  height: 30vh;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  position: relative;
+}
+
+
+
+.elem {
+  height: 95%;
+  width: 30%;
+  margin-top: -70px;
+  overflow: hidden;
+  border-radius: 20px;
+  position: relative;
+}
+
+.elem h2 {
+  
+  height: 100%;
+  width: 100%;
+  background-color: #86370C;
+  display: flex;
+  color: #000;
+  font-weight: 800;
+  align-items: center;
+  justify-content: center;
+  transition: all ease 0.5s;
+  font-size: 2vw;
+  position: absolute;
+  z-index: 10;
+}
+.elem img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: all ease 0.5s;
+  scale: 1.1;
+}
+.elem:hover h2 {
+  color: #fff;
+  background-color: transparent;
+}
+.elem:hover img {
+  scale: 1;
+}
+#page4 h1 {
+  font-size: 2rem;
+  position: absolute;
+  top: -60%;
+  font-weight: 900;
+  font-family: "Sour Gummy", sans-serif;
+  color: #ed5f08;
+  
+}
+#footer {
+  height: 25vh;
+  width: 100%;
+  background: linear-gradient(to left bottom, #ab2828c7 0%, #d96c13 80%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6.5vw;
+  padding: 0 100px;
+}
+
+#f1 img {
+  height: 100px;
+}
+
+#f2 h3 {
+  font-size: 1.6vw;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #000;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+#f3 h3 {
+  font-size: 1.6vw;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #000;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+#f4 h4 {
+  font-size: 1vw;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #000;
+  font-weight: 600;
+  line-height: 20px;
+  margin-bottom: 8px;
+}
+
+
+
+#extra{
+  height: 25%;
+  background-color: rgba(0, 0, 0, 0.39);
+  
+}
+
+
+
+
+
+
+
+
+/* Contact page container */
+
+
+#main{
+  padding: 0.1px;
+}
+
+
+#contact-section {
+  width: 100%;
+  height: 120%;
+  background-color: #444;
+  border-radius: 40px;
+  max-width: 600px;
+  margin: 0px auto 50px; 
+  padding:30px 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+#contact-section h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: 900;
+}
+
+#contact-section p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #f0b01b;
+}
+
+/* Form styles */
+#contact-form {
+  display: flex;
+  height: 50;
+ 
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+#contact-form label {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #f9b751;
+}
+
+#contact-form label span {
+  color: #e04e0b;
+}
+
+#contact-form input,
+#contact-form textarea {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  background-color: #222;
+  color: #fff;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+  outline: 2px solid #f0b01b;
+  background-color: #3b2a0b;
+}
+
+#contact-form textarea {
+  min-height: 120px;
+}
+
+#submit-btn {
+  background: linear-gradient(to right, #e8ce07, #cb5506);
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #000;
+  transition: background-color 0.3s ease;
+}
+
+#submit-btn:hover {
+  background: linear-gradient(to right, #cb5506, #e8ce07);
+  color: #fff;
+}
+
+
+
+/* Product Cards Section */
+#onemore{
+  height: 70px;
+  background-color:#1a1a1a ;
+}
+.product-section {
+  padding: 60px 40px;
+  background-color: #1a1a1a;
+  text-align: center;
+}
+
+.product-section h2 {
+  font-family: "Sour Gummy", sans-serif;
+  font-size: 3.5rem;
+  margin-bottom: 40px;
+  color: #f9b751;
+}
+.product-section p {
+  height: 50%;
+  font-family: "Sour Gummy", sans-serif;
+  font-size: 20px;
+  margin-bottom: 40px;
+  color: #ea981d;
+  text-align: center;
+}
+.product-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background-color: #2e2e2e;
+  border-radius: 20px;
+  width: 280px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgb(255 255 255 / 0.1);
+  transition: transform 0.3s ease;
+  color: #fff;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgb(249 183 81 / 0.6);
+ 
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 15px;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #f9b751;
+}
+
+.product-card p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.product-card button {
+  background: linear-gradient(to left bottom, #cb5506, #e8ce07);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #000;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.product-card button:hover {
+  background: linear-gradient(to right top, #e8ce07, #cb5506);
+  color: #fff;
+}
+
+#more{
+  height: 20px;
+  background-color: #1a1a1a;
+}
+
+
+/* --- Mobile Responsive Styles --- */
+@media (max-width: 768px) {
+    .menu-toggle {
+    
+    
+    display: block;
+ 
+    
+  }
+
+  /* Navbar adjustments */
+ 
+
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    background: #444;
+    padding: 10px;
+    border-radius: 5px;
+    width: 150px;
+    z-index: 9999;
+  }
+
+  .nav-links.show {
+    display: flex;
+   
+  }
+
+
+  /* Nav link styles */
+  #nav a h4 {
+    font-size: 14px;
+    margin: 10px 0;
+  }
+#nav a:hover{
+  color: #c46b2f;
+}
+  /* Page 1 adjustments */
+  #page1 h1 {
+    font-size: 12vw;
+  }
+
+  #page1 p {
+    font-size: 14px;
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  /* About Us section */
+  #about-us {
+    flex-direction: column;
+    padding: 20px;
+    align-items: center;
+  }
+
+  #about-us img {
+    width: 150px;
+    height: 150px;
+  }
+
+  #about-us-in {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+  }
+
+  #about-us-in h3 {
+    font-size: 28px;
+  }
+
+  #about-us-in p {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  /* Cards container */
+  #cards-container {
+    flex-direction: column;
+    gap: 20px;
+    height: auto;
+    padding: 0 10px;
+  }
+
+  .card {
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 15px;
+  }
+
+  /* Green div */
+  #green-div {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  #green-div h4 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  /* CTA button */
+  #CTA {
+    width: 70%;
+    margin: 15px auto 0 auto;
+    padding: 12px 0;
+  }
+
+  /* Page 3 */
+  #page3 > p {
+    font-size: 20px;
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  /* Page 4 */
+  #page4 {
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .elem {
+    width: 90%;
+    margin: 0 auto;
+    height: auto;
+  }
+
+  .elem h2 {
+    font-size: 5vw;
+  }
+
+  /* Footer */
+  #footer {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #f2 h3,
+  #f3 h3 {
+    font-size: 16px;
+  }
+
+  #f4 h4 {
+    font-size: 14px;
+  }
+
+  /* Video */
+  video {
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    object-fit: cover;
+  }
+
+
+  .product-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-card {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
