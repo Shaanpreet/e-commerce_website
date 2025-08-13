@@ -687,15 +687,19 @@ color: #633c01;
 /* --- Mobile Responsive Styles --- */
 @media (max-width: 768px) {
     .menu-toggle {
-    
-    
     display: block;
- 
-    
   }
 
   /* Navbar adjustments */
- 
+  #nav {
+    padding: 0 20px;
+    height: 70px;
+    background-color: rgba(206, 130, 44, 0.85);
+  }
+
+  #nav .logo {
+    height: 40px;
+  }
 
 
   .nav-links {
@@ -727,11 +731,11 @@ color: #633c01;
 }
   /* Page 1 adjustments */
   #page1 h1 {
-    font-size: 12vw;
+  font-size: clamp(2rem, 7.5vw, 6rem);
   }
 
   #page1 p {
-    font-size: 14px;
+    font-size: 1rem;
     width: 90%;
     margin: 0 auto;
   }
@@ -739,13 +743,16 @@ color: #633c01;
   /* About Us section */
   #about-us {
     flex-direction: column;
+    height: auto;
     padding: 20px;
+    margin-bottom: 5px;
     align-items: center;
   }
 
   #about-us img {
-    width: 150px;
-    height: 150px;
+    width: 250px;
+    height: 220px;
+    object-fit: cover;
   }
 
   #about-us-in {
@@ -765,15 +772,18 @@ color: #633c01;
 
   /* Cards container */
   #cards-container {
+   
     flex-direction: column;
     gap: 20px;
+
     height: auto;
     padding: 0 10px;
+    margin-top: 20px;
   }
 
   .card {
-    width: 90%;
     height: auto;
+    width: 90%;
     margin: 0 auto;
     border-radius: 15px;
   }
@@ -802,26 +812,37 @@ color: #633c01;
   #page3 > p {
     font-size: 20px;
     width: 90%;
-    margin: 0 auto;
+    margin: 30px;
   }
 
   /* Page 4 */
   #page4 {
+    display: flex;
     flex-direction: column;
     height: auto;
     gap: 20px;
-    padding: 20px;
+    padding: 200px;
+
   }
 
   .elem {
     width: 90%;
-    margin: 0 auto;
-    height: auto;
+  margin: 0 auto;
+  height: auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
   }
+ 
 
   .elem h2 {
-    font-size: 5vw;
-  }
+  font-size: 5vw;
+  background-color: #86370C;
+  color: #fff;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+}
 
   /* Footer */
   #footer {
